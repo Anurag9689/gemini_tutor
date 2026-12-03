@@ -1,0 +1,47 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+service_account.json
+*service*account*.json
+credentials.json
+client_secrets.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local books, PDFs, and generated audio caches
+book_projects/
+*.pdf
+*.flac
+*.wav
+*.mp3
+
+# Logs
+*.log
+app_debug.log
+logs/
+
+# Python / virtualenvs / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+streamlit
+google-genai>=0.2.0
+pymupdf
+Pillow
+python-dotenv
+google-auth
+numpy
+soundfile
